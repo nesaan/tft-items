@@ -1,0 +1,10 @@
+[
+  { "src": "armor.webp", "alt_names": ["armor", "chainvest", "vest"] },
+  { "src": "bow.webp", "alt_names": ["attack speed", "AS", "bow", "recurve"] },
+  { "src": "glove.webp", "alt_names": ["crit", "critical chance", "glove"] },
+  { "src": "rod.webp", "alt_names": ["rod", "ap", "needless", "ability power"] },
+  { "src": "cloak.webp", "alt_names": ["cloak", "mr", "magic resist", "negatron", "cape"] },
+  { "src": "sword.webp", "alt_names": ["sword", "ad", "bf", "attack damage"] },
+  { "src": "tear.webp", "alt_names": ["mana", "tear"] },
+  { "src": "belt.webp", "alt_names": ["hp", "belt", "giants", "health"] }
+]

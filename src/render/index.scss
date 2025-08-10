@@ -1,0 +1,11 @@
+// @use "pico" with (
+//   $theme-color: "azure"
+// );
+
+/* Custom Class-less version for React */
+@use "pico" with (
+  // Enable <header>, <main>, <footer> inside $semantic-root-element as containers
+  $enable-semantic-container: true,
+
+  $theme-color: "azure"
+)
